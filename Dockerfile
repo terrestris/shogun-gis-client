@@ -13,7 +13,7 @@ COPY . ./
 
 RUN npm run build
 
-FROM ghcr.io/nginx/nginx-unprivileged:1.31-alpine-perl@sha256:98e51d5935e552893f5cb51da14020471b94d85b950daee7ab99c4661455a655 AS app
+FROM ghcr.io/nginx/nginx-unprivileged:1.31-alpine-perl@sha256:1d93a4e4f05a62ae1bc2f520f4c26cf952b47e72439949161e80b000bfd04b65 AS app
 
 ENV SHOGUN_GIS_CLIENT_HOST=shogun-gis-client
 
