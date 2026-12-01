@@ -1,6 +1,7 @@
 import {
   test,
-  expect
+  expect,
+  type Page
 } from '@playwright/test';
 
 import {
@@ -8,43 +9,63 @@ import {
   switchLanguage
 } from './helpers';
 
-export const drawDelete = async (page: any, workerInfo: any) => {
-  // add point to map
-  await page.getByRole('button', {
-    name: 'Point',
-    exact: true
-  }).click();
-  await page.mouse.click(500, 300, { delay: 500 });
-  await page.screenshot({
-    path: './src/e2e-tests/additional-files/screenshots/draw-delete-'
-      + workerInfo.project.name + '-linux.png'
-  });
+test.use({ storageState: './src/e2e-tests/.auth/admin.json' });
 
-  // delete point
-  await page.getByRole('button', {
-    name: 'Delete all',
-    exact: true
-  }).click({ delay: 1000 });
-  await page.mouse.click(500, 300, { delay: 500 });
-
-  await expect(page).not.toHaveScreenshot('draw-delete-'
-    + workerInfo.project.name
-    + '-linux.png', { maxDiffPixels: 100 });
+const CLICK = {
+  x: 500,
+  y: 300
+};
+const clip = {
+  x: CLICK.x - 20,
+  y: CLICK.y - 20,
+  width: 40,
+  height: 40
 };
 
-test.use({
-  storageState: './src/e2e-tests/.auth/admin.json'
-});
+const snapshotArea = async (page: Page) => {
+  await page.mouse.move(0, 0);
+  await page.waitForTimeout(300);
+  return page.screenshot({ clip });
+};
 
-test('draw-delete', async ({
-  page
-}, workerInfo) => {
+const drawDelete = async (page: Page) => {
+  const pointButton = page.getByRole('button', {
+    name: 'Point',
+    exact: true
+  });
+  await expect(pointButton).toBeEnabled();
+  await pointButton.click();
 
-  await page.goto(`/client/?applicationId=${process.env.ID}`);
+  const empty = await snapshotArea(page);
+
+  await page.mouse.click(CLICK.x, CLICK.y);
+  await expect
+    .poll(async () => (await snapshotArea(page)).equals(empty))
+    .toBe(false);
+
+  const deleteAllButton = page.getByRole('button', {
+    name: 'Delete all',
+    exact: true
+  });
+  await expect(deleteAllButton).toBeEnabled();
+  await deleteAllButton.click();
+
+  const confirmButton = page.getByText('OK', { exact: true });
+  await expect(confirmButton).toBeEnabled();
+  await confirmButton.click();
+
+  await expect
+    .poll(async () => (await snapshotArea(page)).equals(empty))
+    .toBe(true);
+};
+
+test('draw-delete', async ({ page }) => {
+  await page.goto(
+    process.env.HOST!.includes('8080') ? '/' : `/client/?applicationId=${process.env.ID}`
+  );
   await closeWelcomeScreen(page);
-
   await page.waitForLoadState('networkidle');
   await switchLanguage(page, 'EN');
   await page.getByRole('button', { name: 'Draw' }).click();
-  await drawDelete(page, workerInfo);
+  await drawDelete(page);
 });
