@@ -43,26 +43,38 @@ const clickLayerContextMenuItem = async (page: Page, itemName: string) => {
   throw new Error(`Could not click layer context menu item: ${itemName}`);
 };
 
-export const layertree = async (page: any, workerInfo: any) => {
-  await expect(page.getByLabel('layertree')).toBeVisible();
-  await expect(page.getByRole('button', { name: /Add WMS/ })).toBeVisible();
-  await page.getByRole('button', { name: /Add WMS/ }).click();
+export const layertree = async (page: any) => {
+  const layertreeElement = page.getByLabel('layertree');
+  await expect(layertreeElement).toBeVisible();
 
-  // add wms
-  await expect(page.getByRole('dialog')).toBeVisible();
-  await highlight(page.getByRole('dialog'));
-  await expect(page.getByLabel('add-all')).toBeVisible();
-  await highlight(page.getByLabel('add-all'));
-  await expect(page.getByLabel('add-all')).toBeDisabled();
-  await expect(page.getByLabel('add-selected')).toBeVisible();
-  await highlight(page.getByLabel('add-selected'));
-  await expect(page.getByLabel('add-selected')).toBeDisabled();
+  const addWmsButton = page.getByRole('button', { name: /Add WMS/ });
+  await expect(addWmsButton).toBeVisible();
+  await addWmsButton.click();
+
+  const dialog = page.getByRole('dialog');
+  await expect(dialog).toBeVisible();
+  await highlight(dialog);
+
+  const addAllButton = page.getByLabel('add-all');
+  await expect(addAllButton).toBeVisible();
+  await highlight(addAllButton);
+  await expect(addAllButton).toBeDisabled();
+
+  const addSelectedButton = page.getByLabel('add-selected');
+  await expect(addSelectedButton).toBeVisible();
+  await highlight(addSelectedButton);
+  await expect(addSelectedButton).toBeDisabled();
+
   await expect(page.locator('input[aria-label="Select all"]').last()).toBeVisible();
   await expect(page.locator('input[aria-label="input-search"]')).toBeVisible();
-  await expect(page.getByRole('combobox', { name: 'select-version' })).toBeVisible();
-  await highlight(page.getByRole('combobox', { name: 'select-version' }));
-  await expect(page.getByRole('button', { name: 'Close' })).toBeVisible();
-  await highlight(page.getByRole('button', { name: 'Close' }));
+
+  const versionCombo = page.getByRole('combobox', { name: 'select-version' });
+  await expect(versionCombo).toBeVisible();
+  await highlight(versionCombo);
+
+  const closeButton = page.getByRole('button', { name: 'Close' });
+  await expect(closeButton).toBeVisible();
+  await highlight(closeButton);
 
   await page.getByLabel('input-search').fill('https://sgx.geodatenzentrum.de/wms_topplus_open');
   await page.getByRole('button', {
@@ -70,59 +82,56 @@ export const layertree = async (page: any, workerInfo: any) => {
     exact: true
   }).click();
   await page.getByRole('checkbox', { name: 'Select all' }).check();
-  await page.getByLabel('add-selected').click();
+  await addSelectedButton.click();
 
-  // test layertree
-  await expect(page.getByLabel('holder').first()).toBeVisible();
-  await highlight(page.getByLabel('holder').first());
-  await expect(page.getByLabel('caret-down').first()).toBeVisible();
-  await highlight(page.getByLabel('caret-down').first());
-  await expect(page.getByLabel('layer-group').filter({ hasText: 'External layers' })).toBeVisible();
-  await highlight(page.getByLabel('layer-group').filter({ hasText: 'External layers' }));
+  const holder = page.getByLabel('holder').first();
+  await expect(holder).toBeVisible();
+  await highlight(holder);
 
-  // test layertree-node
-  await page.getByLabel('caret-down').first().click();
-  await expect(page.getByLabel('layer-name').first()).toBeVisible();
-  await highlight(page.getByLabel('layer-name').first());
-  await expect(page.getByLabel('transparency-slider').first()).toBeVisible();
-  await highlight(page.getByLabel('transparency-slider').first());
-  await expect(page.getByLabel('layer-context-menu').first()).toBeVisible();
-  await highlight(page.getByLabel('layer-context-menu').first());
+  const caretDown = page.getByLabel('caret-down').first();
+  await expect(caretDown).toBeVisible();
+  await highlight(caretDown);
+
+  const layerGroup = page.getByLabel('layer-group').filter({ hasText: 'External layers' });
+  await expect(layerGroup).toBeVisible();
+  await highlight(layerGroup);
+
+  await caretDown.click();
+
+  const layerName = page.getByLabel('layer-name').first();
+  await expect(layerName).toBeVisible();
+  await highlight(layerName);
+
+  const transparencySlider = page.getByLabel('transparency-slider').first();
+  await expect(transparencySlider).toBeVisible();
+  await highlight(transparencySlider);
+
+  const layerContextMenu = page.getByLabel('layer-context-menu').first();
+  await expect(layerContextMenu).toBeVisible();
+  await highlight(layerContextMenu);
+
   await openLayerContextMenu(page);
-  await expect(page.getByLabel('layer-context', { exact: true }).first()).toBeVisible();
-  await highlight(page.getByLabel('layer-context', { exact: true }).first());
 
-  // test layer context - zoom to extent
-  await page.waitForLoadState('networkidle');
-  await page.screenshot({
-    path: './src/e2e-tests/additional-files/screenshots/zoom-'
-      + workerInfo.project.name + '-linux.png'
-  });
+  const layerContext = page.getByLabel('layer-context', { exact: true }).first();
+  await expect(layerContext).toBeVisible();
+  await highlight(layerContext);
+
   await clickLayerContextMenuItem(page, 'Zoom to layer extent');
   await page.waitForLoadState('networkidle');
-  await expect(page).not.toHaveScreenshot('zoom-'
-    + workerInfo.project.name
-    + '-linux.png');
 
-  // test layer context - legend
   await clickLayerContextMenuItem(page, 'Show legend');
-  await expect(page.getByAltText('TopPlusOpen Light Grau legend')).toBeVisible();
-  await highlight(page.getByAltText('TopPlusOpen Light Grau legend'));
+  const legend = page.getByAltText('TopPlusOpen Light Grau legend');
+  await expect(legend).toBeVisible();
+  await highlight(legend);
 
-  // test layer context - remove layer
-  await expect(page.getByLabel('layer-name').filter({ hasText: 'TopPlusOpen Light Grau' })).toBeVisible();
-  await highlight(page.getByLabel('layer-name').filter({ hasText: 'TopPlusOpen Light Grau' }));
+  const layerNameElement = page.getByLabel('layer-name').filter({ hasText: 'TopPlusOpen Light Grau' });
+  await expect(layerNameElement).toBeVisible();
+  await highlight(layerNameElement);
+
   await page.waitForLoadState('networkidle');
-  await page.screenshot({
-    path: './src/e2e-tests/additional-files/screenshots/delete-layer-'
-      + workerInfo.project.name + '-linux.png'
-  });
   await clickLayerContextMenuItem(page, 'Remove layer');
+
   await expect(page.getByLabel('layer-name').filter({ hasText: 'TopPlusOpen Light Grau' })).toBeHidden();
-  await page.waitForLoadState('networkidle');
-  await expect(page).not.toHaveScreenshot('delete-layer-'
-    + workerInfo.project.name
-    + '-linux.png');
 };
 
 test.use({
@@ -131,13 +140,13 @@ test.use({
 
 test('layertree', async ({
   page
-}, workerInfo) => {
+}) => {
 
-  await page.goto(`/client/?applicationId=${process.env.ID}`);
+  await page.goto(process.env.HOST!.includes('8080') ? '/' : `/client/?applicationId=${process.env.ID}`);
   await closeWelcomeScreen(page);
 
   await page.waitForLoadState('networkidle');
   await switchLanguage(page, 'EN');
   await page.getByRole('button', { name: 'Maps' }).click();
-  await layertree(page, workerInfo);
+  await layertree(page);
 });

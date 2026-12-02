@@ -47,7 +47,7 @@ test('query-map-features', async ({
   page
 }) => {
 
-  await page.goto(`/client/?applicationId=${process.env.ID}`);
+  await page.goto(process.env.HOST!.includes('8080') ? '/' : `/client/?applicationId=${process.env.ID}`);
   await closeWelcomeScreen(page);
 
   await page.waitForLoadState('networkidle');
