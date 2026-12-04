@@ -20,15 +20,18 @@
       "api": ""
     },
     "globalName": "SHOGunGISClient",
-    "pluginVersion": "2.9.4",
+    "pluginVersion": "2.9.5",
     "publicPath": "auto"
   },
   "shared": [
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/BackgroundLayerChooser/BackgroundLayerChooser",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/BackgroundLayerChooser/BackgroundLayerChooser",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/BackgroundLayerChooser/BackgroundLayerChooser",
       "assets": {
         "js": {
           "async": [],
@@ -50,10 +53,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/DeleteButton/DeleteButton",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/Button/DeleteButton/DeleteButton",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/DeleteButton/DeleteButton",
       "assets": {
         "js": {
           "async": [],
@@ -75,10 +81,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/DrawButton/DrawButton",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/Button/DrawButton/DrawButton",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/DrawButton/DrawButton",
       "assets": {
         "js": {
           "async": [],
@@ -100,10 +109,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/GeoLocationButton/GeoLocationButton",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/Button/GeoLocationButton/GeoLocationButton",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/GeoLocationButton/GeoLocationButton",
       "assets": {
         "js": {
           "async": [],
@@ -125,10 +137,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/MeasureButton/MeasureButton",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/Button/MeasureButton/MeasureButton",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/MeasureButton/MeasureButton",
       "assets": {
         "js": {
           "async": [],
@@ -146,10 +161,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/ModifyButton/ModifyButton",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/Button/ModifyButton/ModifyButton",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/ModifyButton/ModifyButton",
       "assets": {
         "js": {
           "async": [],
@@ -171,10 +189,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/SimpleButton/SimpleButton",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/Button/SimpleButton/SimpleButton",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/SimpleButton/SimpleButton",
       "assets": {
         "js": {
           "async": [],
@@ -203,10 +224,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/ToggleGroup/ToggleGroup",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/Button/ToggleGroup/ToggleGroup",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/ToggleGroup/ToggleGroup",
       "assets": {
         "js": {
           "async": [],
@@ -228,10 +252,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/ZoomButton/ZoomButton",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/Button/ZoomButton/ZoomButton",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/ZoomButton/ZoomButton",
       "assets": {
         "js": {
           "async": [],
@@ -250,10 +277,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/ZoomToExtentButton/ZoomToExtentButton",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/Button/ZoomToExtentButton/ZoomToExtentButton",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Button/ZoomToExtentButton/ZoomToExtentButton",
       "assets": {
         "js": {
           "async": [],
@@ -272,10 +302,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Field/ScaleCombo/ScaleCombo",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/Field/ScaleCombo/ScaleCombo",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Field/ScaleCombo/ScaleCombo",
       "assets": {
         "js": {
           "async": [],
@@ -297,10 +330,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Grid/PropertyGrid/PropertyGrid",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/Grid/PropertyGrid/PropertyGrid",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Grid/PropertyGrid/PropertyGrid",
       "assets": {
         "js": {
           "async": [],
@@ -322,10 +358,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/LayerTree/LayerTree",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/LayerTree/LayerTree",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/LayerTree/LayerTree",
       "assets": {
         "js": {
           "async": [],
@@ -347,10 +386,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Legend/Legend",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/Legend/Legend",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Legend/Legend",
       "assets": {
         "js": {
           "async": [],
@@ -369,10 +411,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Map/MapComponent/MapComponent",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/Map/MapComponent/MapComponent",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Map/MapComponent/MapComponent",
       "assets": {
         "js": {
           "async": [],
@@ -396,10 +441,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Panel/SearchResultsPanel/SearchResultsPanel",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/Panel/SearchResultsPanel/SearchResultsPanel",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Panel/SearchResultsPanel/SearchResultsPanel",
       "assets": {
         "js": {
           "async": [],
@@ -417,10 +465,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Panel/TimeLayerSliderPanel/TimeLayerSliderPanel",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/Panel/TimeLayerSliderPanel/TimeLayerSliderPanel",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Panel/TimeLayerSliderPanel/TimeLayerSliderPanel",
       "assets": {
         "js": {
           "async": [],
@@ -438,10 +489,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Slider/LayerTransparencySlider/LayerTransparencySlider",
-      "requiredVersion": "^32.7.0",
+      "singleton": true,
+      "requiredVersion": "32.7.0",
+      "shareScope": "default",
       "name": "@terrestris/react-geo/dist/Slider/LayerTransparencySlider/LayerTransparencySlider",
       "version": "32.7.0",
+      "eager": false,
+      "id": "SHOGunGISClient:@terrestris/react-geo/dist/Slider/LayerTransparencySlider/LayerTransparencySlider",
       "assets": {
         "js": {
           "async": [],
@@ -460,10 +514,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/Collection",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/Collection",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/Collection",
       "assets": {
         "js": {
           "async": [],
@@ -486,10 +543,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/Feature",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/Feature",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/Feature",
       "assets": {
         "js": {
           "async": [],
@@ -510,10 +570,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/Geolocation",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/Geolocation",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/Geolocation",
       "assets": {
         "js": {
           "async": [],
@@ -531,10 +594,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/ImageState",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/ImageState",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/ImageState",
       "assets": {
         "js": {
           "async": [],
@@ -561,10 +627,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/Map",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/Map",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/Map",
       "assets": {
         "js": {
           "async": [],
@@ -582,10 +651,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/Object",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/Object",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/Object",
       "assets": {
         "js": {
           "async": [],
@@ -643,10 +715,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/Observable",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/Observable",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/Observable",
       "assets": {
         "js": {
           "async": [],
@@ -705,10 +780,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/Overlay",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/Overlay",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/Overlay",
       "assets": {
         "js": {
           "async": [],
@@ -727,10 +805,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/TileState",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/TileState",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/TileState",
       "assets": {
         "js": {
           "async": [],
@@ -752,10 +833,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/View",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/View",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/View",
       "assets": {
         "js": {
           "async": [],
@@ -773,10 +857,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/control/MousePosition",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/control/MousePosition",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/control/MousePosition",
       "assets": {
         "js": {
           "async": [],
@@ -796,10 +883,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/control/OverviewMap",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/control/OverviewMap",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/control/OverviewMap",
       "assets": {
         "js": {
           "async": [],
@@ -817,10 +907,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/control/ScaleLine",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/control/ScaleLine",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/control/ScaleLine",
       "assets": {
         "js": {
           "async": [],
@@ -840,10 +933,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/control",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/control",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/control",
       "assets": {
         "js": {
           "async": [],
@@ -861,10 +957,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/coordinate",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/coordinate",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/coordinate",
       "assets": {
         "js": {
           "async": [],
@@ -882,10 +981,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/easing",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/easing",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/easing",
       "assets": {
         "js": {
           "async": [],
@@ -925,10 +1027,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/events/Event",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/events/Event",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/events/Event",
       "assets": {
         "js": {
           "async": [],
@@ -1010,10 +1115,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/events/EventType",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/events/EventType",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/events/EventType",
       "assets": {
         "js": {
           "async": [],
@@ -1096,10 +1204,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/events/condition",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/events/condition",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/events/condition",
       "assets": {
         "js": {
           "async": [],
@@ -1132,10 +1243,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/extent",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/extent",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/extent",
       "assets": {
         "js": {
           "async": [],
@@ -1153,10 +1267,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/format/GML2",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/format/GML2",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/format/GML2",
       "assets": {
         "js": {
           "async": [],
@@ -1174,10 +1291,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/format/GML32",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/format/GML32",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/format/GML32",
       "assets": {
         "js": {
           "async": [],
@@ -1197,10 +1317,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/format/GML3",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/format/GML3",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/format/GML3",
       "assets": {
         "js": {
           "async": [],
@@ -1218,10 +1341,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/format/GPX",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/format/GPX",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/format/GPX",
       "assets": {
         "js": {
           "async": [],
@@ -1239,10 +1365,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/format/GeoJSON",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/format/GeoJSON",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/format/GeoJSON",
       "assets": {
         "js": {
           "async": [],
@@ -1260,10 +1389,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/format/KML",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/format/KML",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/format/KML",
       "assets": {
         "js": {
           "async": [],
@@ -1281,10 +1413,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/format/MVT",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/format/MVT",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/format/MVT",
       "assets": {
         "js": {
           "async": [],
@@ -1302,10 +1437,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/format/WFS",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/format/WFS",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/format/WFS",
       "assets": {
         "js": {
           "async": [],
@@ -1323,10 +1461,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/format/WKB",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/format/WKB",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/format/WKB",
       "assets": {
         "js": {
           "async": [],
@@ -1344,10 +1485,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/format/WKT",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/format/WKT",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/format/WKT",
       "assets": {
         "js": {
           "async": [],
@@ -1365,10 +1509,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/format/WMSGetFeatureInfo",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/format/WMSGetFeatureInfo",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/format/WMSGetFeatureInfo",
       "assets": {
         "js": {
           "async": [],
@@ -1387,10 +1534,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/format/WMTSCapabilities",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/format/WMTSCapabilities",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/format/WMTSCapabilities",
       "assets": {
         "js": {
           "async": [],
@@ -1408,10 +1558,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/format/filter/Filter",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/format/filter/Filter",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/format/filter/Filter",
       "assets": {
         "js": {
           "async": [],
@@ -1430,10 +1583,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/format/filter",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/format/filter",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/format/filter",
       "assets": {
         "js": {
           "async": [],
@@ -1451,10 +1607,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/functions",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/functions",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/functions",
       "assets": {
         "js": {
           "async": [],
@@ -1537,10 +1696,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/geom/Circle",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/geom/Circle",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/geom/Circle",
       "assets": {
         "js": {
           "async": [],
@@ -1559,10 +1721,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/geom/Geometry",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/geom/Geometry",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/geom/Geometry",
       "assets": {
         "js": {
           "async": [],
@@ -1582,10 +1747,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/geom/GeometryCollection",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/geom/GeometryCollection",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/geom/GeometryCollection",
       "assets": {
         "js": {
           "async": [],
@@ -1605,10 +1773,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/geom/LineString",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/geom/LineString",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/geom/LineString",
       "assets": {
         "js": {
           "async": [],
@@ -1627,10 +1798,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/geom/LinearRing",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/geom/LinearRing",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/geom/LinearRing",
       "assets": {
         "js": {
           "async": [],
@@ -1649,10 +1823,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/geom/MultiLineString",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/geom/MultiLineString",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/geom/MultiLineString",
       "assets": {
         "js": {
           "async": [],
@@ -1670,10 +1847,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/geom/MultiPoint",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/geom/MultiPoint",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/geom/MultiPoint",
       "assets": {
         "js": {
           "async": [],
@@ -1693,10 +1873,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/geom/MultiPolygon",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/geom/MultiPolygon",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/geom/MultiPolygon",
       "assets": {
         "js": {
           "async": [],
@@ -1715,10 +1898,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/geom/Point",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/geom/Point",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/geom/Point",
       "assets": {
         "js": {
           "async": [],
@@ -1738,10 +1924,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/geom/Polygon",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/geom/Polygon",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/geom/Polygon",
       "assets": {
         "js": {
           "async": [],
@@ -1759,10 +1948,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/has",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/has",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/has",
       "assets": {
         "js": {
           "async": [],
@@ -1807,10 +1999,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/DblClickDragZoom",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/DblClickDragZoom",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/DblClickDragZoom",
       "assets": {
         "js": {
           "async": [],
@@ -1828,10 +2023,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/DoubleClickZoom",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/DoubleClickZoom",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/DoubleClickZoom",
       "assets": {
         "js": {
           "async": [],
@@ -1851,10 +2049,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/DragPan",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/DragPan",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/DragPan",
       "assets": {
         "js": {
           "async": [],
@@ -1874,10 +2075,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/DragRotate",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/DragRotate",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/DragRotate",
       "assets": {
         "js": {
           "async": [],
@@ -1897,10 +2101,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/DragRotateAndZoom",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/DragRotateAndZoom",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/DragRotateAndZoom",
       "assets": {
         "js": {
           "async": [],
@@ -1918,10 +2125,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/DragZoom",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/DragZoom",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/DragZoom",
       "assets": {
         "js": {
           "async": [],
@@ -1939,10 +2149,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/Draw",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/Draw",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/Draw",
       "assets": {
         "js": {
           "async": [],
@@ -1960,10 +2173,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/KeyboardPan",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/KeyboardPan",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/KeyboardPan",
       "assets": {
         "js": {
           "async": [],
@@ -1983,10 +2199,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/KeyboardZoom",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/KeyboardZoom",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/KeyboardZoom",
       "assets": {
         "js": {
           "async": [],
@@ -2006,10 +2225,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/Modify",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/Modify",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/Modify",
       "assets": {
         "js": {
           "async": [],
@@ -2027,10 +2249,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/MouseWheelZoom",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/MouseWheelZoom",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/MouseWheelZoom",
       "assets": {
         "js": {
           "async": [],
@@ -2050,10 +2275,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/PinchRotate",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/PinchRotate",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/PinchRotate",
       "assets": {
         "js": {
           "async": [],
@@ -2073,10 +2301,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/PinchZoom",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/PinchZoom",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/PinchZoom",
       "assets": {
         "js": {
           "async": [],
@@ -2096,10 +2327,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/Pointer",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/Pointer",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/Pointer",
       "assets": {
         "js": {
           "async": [],
@@ -2130,10 +2364,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/Select",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/Select",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/Select",
       "assets": {
         "js": {
           "async": [],
@@ -2151,10 +2388,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/Translate",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/Translate",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/Translate",
       "assets": {
         "js": {
           "async": [],
@@ -2172,10 +2412,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/interaction/defaults",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/interaction/defaults",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/interaction/defaults",
       "assets": {
         "js": {
           "async": [],
@@ -2193,10 +2436,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/layer/Group",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/layer/Group",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/layer/Group",
       "assets": {
         "js": {
           "async": [],
@@ -2215,10 +2461,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/layer/Image",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/layer/Image",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/layer/Image",
       "assets": {
         "js": {
           "async": [],
@@ -2236,10 +2485,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/layer/Layer",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/layer/Layer",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/layer/Layer",
       "assets": {
         "js": {
           "async": [],
@@ -2257,10 +2509,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/layer/Tile",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/layer/Tile",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/layer/Tile",
       "assets": {
         "js": {
           "async": [],
@@ -2280,10 +2535,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/layer/Vector",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/layer/Vector",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/layer/Vector",
       "assets": {
         "js": {
           "async": [],
@@ -2301,10 +2559,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/layer/VectorTile",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/layer/VectorTile",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/layer/VectorTile",
       "assets": {
         "js": {
           "async": [],
@@ -2322,10 +2583,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/layer/WebGLTile",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/layer/WebGLTile",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/layer/WebGLTile",
       "assets": {
         "js": {
           "async": [],
@@ -2343,10 +2607,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/loadingstrategy",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/loadingstrategy",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/loadingstrategy",
       "assets": {
         "js": {
           "async": [],
@@ -2365,10 +2632,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/ol.css",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/ol.css",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/ol.css",
       "assets": {
         "js": {
           "async": [],
@@ -2389,10 +2659,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/proj/Units",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/proj/Units",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/proj/Units",
       "assets": {
         "js": {
           "async": [],
@@ -2411,10 +2684,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/proj/proj4",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/proj/proj4",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/proj/proj4",
       "assets": {
         "js": {
           "async": [],
@@ -2433,10 +2709,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/proj",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/proj",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/proj",
       "assets": {
         "js": {
           "async": [],
@@ -2454,10 +2733,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/render/Feature",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/render/Feature",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/render/Feature",
       "assets": {
         "js": {
           "async": [],
@@ -2475,10 +2757,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/render/canvas",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/render/canvas",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/render/canvas",
       "assets": {
         "js": {
           "async": [],
@@ -2498,10 +2783,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/render",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/render",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/render",
       "assets": {
         "js": {
           "async": [],
@@ -2519,10 +2807,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/size",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/size",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/size",
       "assets": {
         "js": {
           "async": [],
@@ -2548,10 +2839,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/source/GeoTIFF",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/source/GeoTIFF",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/source/GeoTIFF",
       "assets": {
         "js": {
           "async": [],
@@ -2569,10 +2863,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/source/ImageWMS",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/source/ImageWMS",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/source/ImageWMS",
       "assets": {
         "js": {
           "async": [],
@@ -2591,10 +2888,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/source/OSM",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/source/OSM",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/source/OSM",
       "assets": {
         "js": {
           "async": [],
@@ -2614,10 +2914,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/source/Raster",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/source/Raster",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/source/Raster",
       "assets": {
         "js": {
           "async": [],
@@ -2635,10 +2938,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/source/Source",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/source/Source",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/source/Source",
       "assets": {
         "js": {
           "async": [],
@@ -2661,10 +2967,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/source/StadiaMaps",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/source/StadiaMaps",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/source/StadiaMaps",
       "assets": {
         "js": {
           "async": [],
@@ -2683,10 +2992,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/source/TileJSON",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/source/TileJSON",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/source/TileJSON",
       "assets": {
         "js": {
           "async": [],
@@ -2706,10 +3018,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/source/TileWMS",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/source/TileWMS",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/source/TileWMS",
       "assets": {
         "js": {
           "async": [],
@@ -2727,10 +3042,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/source/Vector",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/source/Vector",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/source/Vector",
       "assets": {
         "js": {
           "async": [],
@@ -2748,10 +3066,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/source/VectorTile",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/source/VectorTile",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/source/VectorTile",
       "assets": {
         "js": {
           "async": [],
@@ -2769,10 +3090,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/source/WMTS",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/source/WMTS",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/source/WMTS",
       "assets": {
         "js": {
           "async": [],
@@ -2791,10 +3115,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/source/XYZ",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/source/XYZ",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/source/XYZ",
       "assets": {
         "js": {
           "async": [],
@@ -2816,10 +3143,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/source",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/source",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/source",
       "assets": {
         "js": {
           "async": [],
@@ -2837,10 +3167,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/sphere",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/sphere",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/sphere",
       "assets": {
         "js": {
           "async": [],
@@ -2859,10 +3192,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/style/Circle",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/style/Circle",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/style/Circle",
       "assets": {
         "js": {
           "async": [],
@@ -2881,10 +3217,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/style/Fill",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/style/Fill",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/style/Fill",
       "assets": {
         "js": {
           "async": [],
@@ -2904,10 +3243,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/style/Icon",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/style/Icon",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/style/Icon",
       "assets": {
         "js": {
           "async": [],
@@ -2927,10 +3269,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/style/Image",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/style/Image",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/style/Image",
       "assets": {
         "js": {
           "async": [],
@@ -2950,10 +3295,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/style/RegularShape",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/style/RegularShape",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/style/RegularShape",
       "assets": {
         "js": {
           "async": [],
@@ -2971,10 +3319,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/style/Stroke",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/style/Stroke",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/style/Stroke",
       "assets": {
         "js": {
           "async": [],
@@ -2993,10 +3344,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/style/Style",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/style/Style",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/style/Style",
       "assets": {
         "js": {
           "async": [],
@@ -3014,10 +3368,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/style/Text",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/style/Text",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/style/Text",
       "assets": {
         "js": {
           "async": [],
@@ -3037,10 +3394,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/tilegrid/TileGrid",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/tilegrid/TileGrid",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/tilegrid/TileGrid",
       "assets": {
         "js": {
           "async": [],
@@ -3058,10 +3418,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/tilegrid/WMTS",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/tilegrid/WMTS",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/tilegrid/WMTS",
       "assets": {
         "js": {
           "async": [],
@@ -3083,10 +3446,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/tilegrid",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/tilegrid",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/tilegrid",
       "assets": {
         "js": {
           "async": [],
@@ -3106,10 +3472,13 @@
       "fallback": ""
     },
     {
-      "id": "SHOGunGISClient:ol/util",
-      "requiredVersion": "^10.11.0",
+      "singleton": true,
+      "requiredVersion": "10.11.0",
+      "shareScope": "default",
       "name": "ol/util",
       "version": "10.11.0",
+      "eager": false,
+      "id": "SHOGunGISClient:ol/util",
       "assets": {
         "js": {
           "async": [],
