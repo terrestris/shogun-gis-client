@@ -87,12 +87,12 @@
     "util": "0.12.5"
   },
   "devDependencies": {
-    "@babel/cli": "7.29.7",
-    "@babel/core": "7.29.16",
-    "@babel/preset-env": "7.29.14",
-    "@babel/preset-react": "7.29.7",
-    "@babel/preset-typescript": "7.29.16",
-    "@babel/runtime": "7.29.16",
+    "@babel/cli": "7.29.17",
+    "@babel/core": "7.29.17",
+    "@babel/preset-env": "7.29.17",
+    "@babel/preset-react": "7.29.17",
+    "@babel/preset-typescript": "7.29.17",
+    "@babel/runtime": "7.29.17",
     "@casualbot/jest-sonar-reporter": "2.7.1",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
