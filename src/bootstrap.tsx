@@ -458,8 +458,16 @@ const initKeycloak = async () => {
     })();
   };
 
+  const redirectUrl = new URL(window.location.href);
+  const loginAfterLogout = redirectUrl.searchParams.get('loginAfterLogout') === 'true';
+
+  if (loginAfterLogout) {
+    redirectUrl.searchParams.delete('loginAfterLogout');
+    window.history.replaceState(window.history.state, '', redirectUrl.href);
+  }
+
   await keycloak.init({
-    onLoad: keycloakOnLoad,
+    onLoad: loginAfterLogout ? 'login-required' : keycloakOnLoad,
     checkLoginIframe: false
   });
 

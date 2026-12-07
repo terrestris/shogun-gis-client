@@ -1,7 +1,4 @@
-import React, {
-  useEffect,
-  useState
-} from 'react';
+import React from 'react';
 
 import {
   faUserCog,
@@ -46,21 +43,10 @@ export const UserMenu: React.FC = (): JSX.Element => {
     t
   } = useTranslation();
 
-  const [loginUrl, setLoginUrl] = useState<string>();
-
   const client = useSHOGunAPIClient();
   const keycloak = client?.getKeycloak();
 
   const user = useAppSelector((state) => state.user);
-
-  useEffect(() => {
-    const getLoginUrl = async () => {
-      const url = await keycloak?.createLoginUrl();
-      setLoginUrl(url);
-    };
-
-    getLoginUrl();
-  }, [keycloak]);
 
   const onMenuClick = (evt: MenuInfo) => {
     switch (evt.key) {
@@ -71,8 +57,11 @@ export const UserMenu: React.FC = (): JSX.Element => {
         break;
       case 'logout':
         if (keycloak) {
+          const redirectUrl = new URL(window.location.href);
+          redirectUrl.hash = '';
+          redirectUrl.searchParams.set('loginAfterLogout', 'true');
           keycloak.logout({
-            redirectUri: loginUrl
+            redirectUri: redirectUrl.href
           });
         }
         break;
