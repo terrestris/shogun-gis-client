@@ -1,3 +1,18 @@
+## [12.0.4](https://github.com/terrestris/shogun-gis-client/compare/v12.0.3...v12.0.4) (2026-12-07)
+
+
+### Bug Fixes
+
+* **auth:** restore login after logout ([2ef4619](https://github.com/terrestris/shogun-gis-client/commit/2ef461987e60a640548187d9d3933835bc538373))
+* **deps:** update dependency @reduxjs/toolkit to v2.15.0 ([#3136](https://github.com/terrestris/shogun-gis-client/issues/3136)) ([a77c7fe](https://github.com/terrestris/shogun-gis-client/commit/a77c7fe5d278e7cea183f904ca1d062202f780e7))
+* **deps:** update dependency @reduxjs/toolkit to v2.16.0 ([#3155](https://github.com/terrestris/shogun-gis-client/issues/3155)) ([b5ed38c](https://github.com/terrestris/shogun-gis-client/commit/b5ed38cb478d024bb4fa495490bf7372d1501e94))
+* **deps:** update dependency @terrestris/shogun-util to v10.13.2 ([#3132](https://github.com/terrestris/shogun-gis-client/issues/3132)) ([206cc2f](https://github.com/terrestris/shogun-gis-client/commit/206cc2fc7f443330ad3eb546fd9fcdc9b5cd3147))
+* **deps:** update dependency @types/react to v18.3.32 ([#3145](https://github.com/terrestris/shogun-gis-client/issues/3145)) ([c57325a](https://github.com/terrestris/shogun-gis-client/commit/c57325a9f03a5e6605c5ce22a46b0e43f8f2d1e1))
+* **deps:** update dependency geostyler to v18.7.0 ([#3158](https://github.com/terrestris/shogun-gis-client/issues/3158)) ([ee6f3b6](https://github.com/terrestris/shogun-gis-client/commit/ee6f3b695f0dc7541ea3f386959b2cfa24e969d1))
+* **deps:** update dependency i18next-browser-languagedetector to v8.3.1 ([#3133](https://github.com/terrestris/shogun-gis-client/issues/3133)) ([f56b61d](https://github.com/terrestris/shogun-gis-client/commit/f56b61d6e7c00e446ff1e14638829c03ac74830c))
+* **deps:** update dependency js-md5 to v0.11.0 ([#3134](https://github.com/terrestris/shogun-gis-client/issues/3134)) ([b4a6874](https://github.com/terrestris/shogun-gis-client/commit/b4a6874610be0ae2f4637b538cd719feec7bb062))
+* **deps:** update dependency proj4 to v2.23.0 ([#3126](https://github.com/terrestris/shogun-gis-client/issues/3126)) ([e0660a7](https://github.com/terrestris/shogun-gis-client/commit/e0660a705c3f4e9b45fd92802cc106909d9e4276))
+
 ## [12.0.3](https://github.com/terrestris/shogun-gis-client/compare/v12.0.2...v12.0.3) (2026-11-20)
 
 
