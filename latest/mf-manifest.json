@@ -20,7 +20,7 @@
       "api": ""
     },
     "globalName": "SHOGunGISClient",
-    "pluginVersion": "2.9.5",
+    "pluginVersion": "2.9.7",
     "publicPath": "auto"
   },
   "shared": [
