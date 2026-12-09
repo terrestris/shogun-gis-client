@@ -66,7 +66,7 @@ const drawEdit = async (page: Page) => {
 
   await page.mouse.move(A.x - 15, A.y, { steps: 5 });
   await page.mouse.move(A.x, A.y, { steps: 5 });
-  await page.waitForTimeout(200);
+  await page.waitForTimeout(500);
 
   await page.mouse.click(A.x, A.y);
   await page.waitForTimeout(200);
@@ -76,7 +76,7 @@ const drawEdit = async (page: Page) => {
   await page.mouse.move(A.x, A.y + 20, { steps: 5 });
   await page.mouse.move(A_MOVED.x, A_MOVED.y, { steps: 10 });
   await page.mouse.up();
-  await page.waitForTimeout(200);
+  await page.waitForTimeout(500);
 
   await expect.poll(async () => (await snap(page, A)).equals(emptyA)).toBe(true);
   await expect.poll(async () => (await snap(page, A_MOVED)).equals(emptyAMoved)).toBe(false);

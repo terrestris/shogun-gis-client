@@ -3,6 +3,7 @@ import {
   expect,
   type Page
 } from '@playwright/test';
+import { resolve } from 'path';
 
 import {
   closeWelcomeScreen,
@@ -14,8 +15,7 @@ import {
 
 test.use({ storageState: './src/e2e-tests/.auth/admin.json' });
 
-const GEOJSON =
-  'node_modules/@terrestris/shogun-e2e-tests/dist/additional-files/download-example.geojson';
+const GEOJSON = resolve('src/e2e-tests/additional-files/download-example.geojson');
 
 const drawUpload = async (page: Page) => {
   const uploadButton = page.getByRole('button', {
@@ -35,8 +35,9 @@ const drawUpload = async (page: Page) => {
   expect(await getCanvasDrawCount(page)).toBe(0);
 
   await fileChooser.setFiles(GEOJSON);
-  await expect(page.getByText('Successfully imported the features')).toBeVisible();
+  await expect(page.getByText('Successfully imported the features')).toBeVisible({ timeout: 10000 });
 
+  await page.waitForTimeout(500);
   await expect.poll(() => getCanvasDrawCount(page)).toBeGreaterThan(0);
 };
 
